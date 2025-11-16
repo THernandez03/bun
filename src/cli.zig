@@ -587,6 +587,8 @@ pub const Command = struct {
             RootCommandMatcher.case("test") => .TestCommand,
 
             RootCommandMatcher.case("pm") => .PackageManagerCommand,
+            RootCommandMatcher.case("ls") => .PackageManagerCommand,
+            RootCommandMatcher.case("list") => .PackageManagerCommand,
 
             RootCommandMatcher.case("add"), RootCommandMatcher.case("a") => .AddCommand,
 
@@ -622,7 +624,6 @@ pub const Command = struct {
             RootCommandMatcher.case("logout") => .ReservedCommand,
             RootCommandMatcher.case("whoami") => .PackageManagerCommand,
             RootCommandMatcher.case("prune") => .ReservedCommand,
-            RootCommandMatcher.case("list") => .PackageManagerCommand,
             RootCommandMatcher.case("why") => .WhyCommand,
 
             RootCommandMatcher.case("-e") => .AutoCommand,
